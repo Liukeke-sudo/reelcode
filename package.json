@@ -1,7 +1,7 @@
-﻿{
+{
   "name": "reelcode",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "Local-first, plugin-based vertical video production pipeline (HTML timeline -> MP4)",
   "license": "MIT",
@@ -12,7 +12,7 @@
     "demo:inspect": "node src/cli.js inspect examples/hello-world",
     "doctor": "node src/cli.js doctor"
   },
-  "files": ["src", "templates", "plugins", "SKILL.md"],
+  "files": ["src", "plugins", "SKILL.md", "README.md", "README.en.md"],
   "keywords": ["video", "vertical", "tiktok", "remotion", "ffmpeg", "local-first", "plugin"],
-  "repository": { "type": "git", "url": "https://github.com/<your-org>/reelcode.git" }
+  "repository": { "type": "git", "url": "https://github.com/Liukeke-sudo/reelcode.git" }
 }
