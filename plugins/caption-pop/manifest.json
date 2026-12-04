@@ -1,0 +1,18 @@
+{
+  "id": "caption-pop",
+  "name": "逐字弹入字幕",
+  "version": "0.1.0",
+  "type": "caption",
+  "license": "MIT",
+  "author": "reelcode",
+  "description": "逐字上浮 + 缩放回弹，关键词自动高亮。TikTok / 抖音最常见的一种字幕动效。",
+  "inputs": ["text", "timeRange", "keywords"],
+  "outputs": ["layer"],
+  "params": {
+    "stagger": { "type": "number", "default": 0.028, "min": 0.01, "max": 0.1, "unit": "s" },
+    "bounce": { "type": "number", "default": 1.4, "min": 1.0, "max": 2.0 },
+    "highlight": { "type": "boolean", "default": true }
+  },
+  "peakTier": "free",
+  "engines": { "reelcode": ">=0.1.0" }
+}

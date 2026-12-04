@@ -1,0 +1,15 @@
+node_modules/
+dist/
+out/
+frames/
+*.mp4
+*.mov
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+coverage/
+*.tmp

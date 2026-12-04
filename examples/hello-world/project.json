@@ -1,0 +1,36 @@
+{
+  "name": "hello-world",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "duration": 6,
+  "safeArea": { "top": 10, "bottom": 20, "x": 8 },
+  "scenes": [
+    {
+      "start": 0,
+      "end": 2,
+      "kicker": "REELCODE",
+      "title": "别再对 AI 说\n「你是专家」",
+      "body": "一个 6 秒的最小示例"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "kicker": "STEP_01",
+      "title": "先问它：\n我还缺什么？",
+      "body": "让 AI 帮你补全信息缺口"
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "kicker": "STEP_02",
+      "title": "再给它\n一个方向",
+      "body": "有边界，结果才收敛"
+    }
+  ],
+  "subtitles": [
+    { "start": 0.0, "end": 2.0, "text": "这是 *reelcode* 的最小示例" },
+    { "start": 2.0, "end": 4.0, "text": "先问 AI：我还缺什么" },
+    { "start": 4.0, "end": 6.0, "text": "给方向，结果才*收敛*" }
+  ]
+}
